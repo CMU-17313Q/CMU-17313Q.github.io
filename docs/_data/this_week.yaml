@@ -26,9 +26,4 @@ recitation:
   quiz: ''
   slides: ''
 
-teamsurvey:
-  closedate: Mon Nov 30
-  deadline: Mon Nov 30 @ 11:59pm
-  link: https://forms.gle/KpSdZZRim7MgzR6p8
-  name: Team Survey 11 (Nov 24 - Nov 30)
-  opendate: Tue Nov 24
+teamsurvey: null
