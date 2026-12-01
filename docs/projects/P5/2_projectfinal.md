@@ -43,7 +43,6 @@ The Final Exam time is dedicated to group presentations **(in-person)** about yo
 - Presentations are up to **6 minutes long, with 2 minutes Q&A**.
 - The order of presentations is randomly determined.
 - Participation from all team members during the presentation is **required**.
-- Every individual will be asked to provide constructive feedback for other presentations in class via an paper form (which we will provide day-of).
 
 !!! warning "Presentation Attendance"
     For full credit, you would have to be on time for the presentation session (within 10 minutes of start time). If you are unable to attend in-person, you have to send an email with justification to the instructors and cc your TA **at least a week before your final exam timeslot** so that appropriate arrangements can be made. Exceptions to notification deadline will only be made for unforeseeable circumstances.
