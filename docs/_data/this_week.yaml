@@ -6,9 +6,4 @@ projects: []
 
 recitation: null
 
-teamsurvey:
-  closedate: Mon Dec 7
-  deadline: Mon Dec 7 @ 11:59pm
-  link: https://forms.gle/hQiEUvZEXPffMyun9
-  name: Team Survey 12 (Dec 1 - Dec 7)
-  opendate: Tue Dec 1
+teamsurvey: null
