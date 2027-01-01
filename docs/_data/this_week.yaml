@@ -6,4 +6,9 @@ projects: []
 
 recitation: null
 
-teamsurvey: null
+teamsurvey:
+  closedate: Mon Sep 14
+  deadline: Mon Sep 14 @ 11:59pm
+  link: ''
+  name: Team Survey 1 (Sep 8 -  Sep 14)
+  opendate: Tue Sep 8
