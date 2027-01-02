@@ -1,10 +1,30 @@
-lectures: []
+lectures:
+- date: Sun Aug 23
+  link: assets/pdfs/01-Intro.pdf
+  name: Intro
+- date: Tue Aug 25
+  link: assets/pdfs/02-SWE with AI.pdf
+  name: SE with AI
+  reading:
+    link: readings/R1
+    name: From Technical Debt to Cognitive Debt
 
 problemsets: []
 
-projects: []
+projects:
+- date: Sun Aug 23
+  deadline: Due Sun Aug 30th @ 11:59pm
+  end_date: 2027-08-31 00:00:00
+  link: projects/P1
+  name: 'Project 1A: Build Checkpoint'
+  numDays: 6
 
-recitation: null
+recitation:
+  date: Mon Aug 24
+  handout: recitations/reci1-githubdevcontainers
+  name: 'Recitation 1: GitHub, Dev Containers, and TypeScript'
+  quiz: https://gradescope.com/courses/1360202/assignments/8461221/
+  slides: assets/pdfs/Recitation-01-Setup.pdf
 
 teamsurvey:
   closedate: Mon Sep 14
